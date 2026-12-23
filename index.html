@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabor da Praça — restaurante fictício (demonstração)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <p class="marca">Sabor da Praça</p>
+  <nav aria-label="Navegação principal">
+    <a href="#cardapio">Cardápio</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Comida caseira, sem pressa.</h1>
+    <p>Restaurante fictício criado para demonstração de portfólio. O nome, os pratos, os preços e o contato abaixo são inventados — não é um estabelecimento real.</p>
+    <!-- Número fictício de demonstração: troque pelo WhatsApp real do cliente ao adaptar. -->
+    <a class="cta" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp (demonstração)</a>
+  </section>
+
+  <section id="cardapio">
+    <h2>Cardápio</h2>
+    <div class="filtros" role="group" aria-label="Filtrar cardápio por categoria">
+      <button type="button" class="filtro ativo" data-categoria="todas">Tudo</button>
+      <button type="button" class="filtro" data-categoria="pratos">Pratos</button>
+      <button type="button" class="filtro" data-categoria="lanches">Lanches</button>
+      <button type="button" class="filtro" data-categoria="bebidas">Bebidas</button>
+      <button type="button" class="filtro" data-categoria="sobremesas">Sobremesas</button>
+    </div>
+    <ul id="itens" class="grade"></ul>
+    <p id="vazio" hidden>Nada nessa categoria por enquanto.</p>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <p>Texto de exemplo: aqui entraria a história do restaurante, o horário de funcionamento e o que a casa faz de diferente. Numa página real, esse espaço seria escrito com as informações do cliente — nada disso existe de verdade neste projeto.</p>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Endereço fictício: Rua das Flores, 123 — Centro. Horário fictício: terça a domingo, das 11h às 22h.</p>
+    <a class="cta" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Chamar no WhatsApp (número de demonstração)</a>
+  </section>
+</main>
+
+<footer>
+  <p>Sabor da Praça — projeto de demonstração. Nenhum pedido real é recebido por esta página.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
